@@ -1,5 +1,5 @@
 #!/bin/bash
-# Fotobir database backup script
+# FotoMil database backup script
 # Usage: ./scripts/backup.sh
 # Cron: 0 3 * * * /path/to/photographer-assistant-web/scripts/backup.sh
 

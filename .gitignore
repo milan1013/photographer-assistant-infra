@@ -1,2 +1,19 @@
-*.sql.gz
+# Secrets
+.env
+.env.*
 *.env
+
+# Runtime data
+backups/
+*.sql.gz
+dump/
+
+# Sub-repos (tracked separately)
+backend/
+frontend/
+
+# Tooling caches / local-only
+.claude/
+.mcp.json
+.playwright-mcp/
+start claude.bat
