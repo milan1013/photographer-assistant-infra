@@ -1,5 +1,5 @@
 #!/bin/bash
-# Fotobir database restore script
+# FotoMil database restore script
 # Usage: ./scripts/restore.sh backups/db_20260328_030000.sql.gz
 
 if [ -z "$1" ]; then
